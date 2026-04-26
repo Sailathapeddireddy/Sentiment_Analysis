@@ -1,0 +1,7 @@
+pandas 
+sklearn
+nltk
+imblearn
+flask
+streamlit
+joblib
